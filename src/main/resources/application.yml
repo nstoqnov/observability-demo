@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: observability-demo
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  metrics:
+    tags:
+      application: observability-demo
